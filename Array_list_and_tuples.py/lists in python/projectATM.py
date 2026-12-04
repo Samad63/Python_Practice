@@ -23,6 +23,9 @@ a1.deposit(2000)
 a1.withdraw(1000)
 a1.display()
 
-
+a2 = Bank_Account("Arman", 6000)
+a2.deposit(3000)
+a2.withdraw(2000)
+a2.display()
 
     
